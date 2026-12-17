@@ -25,6 +25,7 @@ void Engine::play()
 		bool winner = false;
 		int currentRound = 1;
 		string hiddenWord = wordGenerator->getRandomizedWord();
+		int NUM_LIVES = 10;
 
 		while (currentRound <= NUM_LIVES)
 		{
@@ -41,7 +42,7 @@ void Engine::play()
 			If the player did not win, call the incorrectGuess function and increment the
 			currentRound variable.
 			*/
-			if(validation->isPlayerGuessValid(playerGuess, WORD_LEN))
+			if(!(validation->isPlayerGuessValid(playerGuess, WORD_LEN)))
 			{
 				invalidPlayerGuess();
 				continue;
@@ -56,7 +57,9 @@ void Engine::play()
 			{
 				incorrectGuess(hiddenWord, playerGuess);
 				currentRound++;
+				
 			}
+			
 		}
 
 		/*
@@ -67,8 +70,11 @@ void Engine::play()
 		{
 			playerLoses();
 		}
+		
 
-	} while (playAgain());
+
+	} 
+	while (playAgain());
 }
 
 bool Engine::playAgain()
