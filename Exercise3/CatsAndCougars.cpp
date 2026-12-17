@@ -5,6 +5,10 @@ TODO: the constructor should call the reset function.
 The reset function will set both the cats and cougars
 class member variables to 0.
 */
+ /**
+ * @brief Initalizes the CatsAndCougars object and resets the counts for cats and cougars.
+ * @return none
+ */
 CatsAndCougars::CatsAndCougars()
 {
    reset();
@@ -14,6 +18,10 @@ CatsAndCougars::CatsAndCougars()
 TODO: the getCats getter/accessor function only returns
 the value of the cats class member variable.
 */
+ /**
+ * @brief Gets the number of cats counted.
+ * @return cats: The number of cats counted.
+ */
 int CatsAndCougars::getCats()
 {
     
@@ -25,6 +33,10 @@ int CatsAndCougars::getCats()
 TODO: the getCougars getter/accessor function only returns
 the value of the cougars class member variable.
 */
+ /**
+ * @brief Gets the number of cougars counted.
+ * @return cougars: The number of cougars counted.
+ */
 int CatsAndCougars::getCougars()
 {
     
@@ -38,6 +50,13 @@ cats and cougars. Ensure the reset function is called first.
 By callin the reset function, the count function ensures
 the cats and cougars class member variables are reset to 0.
 */
+ /**
+ * @brief Main logic for counting cats and cougars based on the provided words.  Cats being matching letters in the same position, 
+ * and cougars being matching letters in different positions.
+ * @param lword The left word to compare.
+ * @param rword The right word to compare.
+ * @return none
+ */
 void CatsAndCougars::count(string lword, string rword)
 {
     reset();
@@ -86,6 +105,10 @@ void CatsAndCougars::count(string lword, string rword)
 TODO: The reset function should only set the cats and cougars
 class member variables to 0.
 */
+ /**
+ * @brief Resets the number of cats and cougars to 0
+ * @return none
+ */
 void CatsAndCougars::reset()
 {
     cats = 0;

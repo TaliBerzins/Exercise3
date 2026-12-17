@@ -10,11 +10,23 @@ Engine::Engine()
 /*
 TODO: deallocate any pointers used by this class
 */
+
+ /**
+ * @brief Deletes pointers implemented by the class to prevent memory leaks.
+ * @return none
+ */
 Engine::~Engine()
 {
-
+delete catsAndCougars;
+	delete validation;
+	delete wordGenerator;
 }
 
+ /**
+ * @brief The game engines logic is implemented here.  The player is prompted to guess the hidden word
+ *  and the game will continue until the player wins or loses.
+ * @return none
+ */
 void Engine::play()
 {
 	// TODO: call the Instructions static print function
